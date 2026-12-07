@@ -1,0 +1,208 @@
+{
+  "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCCLACBS",
+  "input_mode": "live",
+  "snapshot_sha256": "59567c9a84cfa170bd5c65f58a7cc288ffddfc6d66dfa99df43dcde1abc1d6a6",
+  "tensorflow_version": "2.20.0",
+  "quarters": 143,
+  "latest_observed": {
+    "quarter": "2026Q3",
+    "rate_pct": 2.83
+  },
+  "holdout": {
+    "first": "2020Q4",
+    "last": "2026Q3",
+    "quarters": 24,
+    "mae_percentage_points": {
+      "no_change": 0.11583333333333334,
+      "ridge": 0.07759432236353556,
+      "tensorflow": 0.10044770645598573
+    },
+    "tensorflow_minus_no_change_mae": -0.015385626877347605,
+    "paired_block_bootstrap_ci95": [
+      -0.0563056977832069,
+      0.019970081626748064
+    ]
+  },
+  "next_quarter": "2026Q4",
+  "next_rate_forecasts_pct": {
+    "no_change": 2.83,
+    "ridge": 2.8358445167541504,
+    "tensorflow": 2.815918536782265
+  },
+  "last_observation_plus_0_5pp_forecast_shift_pp": {
+    "no_change": 0.5,
+    "ridge": 0.5507395267486572,
+    "tensorflow": 0.6495787054300308
+  },
+  "decision": "Retain the no-change benchmark as the reference forecast",
+  "holdout_forecasts": [
+    {
+      "quarter": "2020Q4",
+      "observed_pct": 2.1,
+      "no_change": 1.99,
+      "ridge": 1.93863844871521,
+      "tensorflow": 1.779816364645958
+    },
+    {
+      "quarter": "2021Q1",
+      "observed_pct": 1.88,
+      "no_change": 2.1,
+      "ridge": 2.0460357666015625,
+      "tensorflow": 1.9773322105407716
+    },
+    {
+      "quarter": "2021Q2",
+      "observed_pct": 1.59,
+      "no_change": 1.88,
+      "ridge": 1.875299096107483,
+      "tensorflow": 1.8443061459064483
+    },
+    {
+      "quarter": "2021Q3",
+      "observed_pct": 1.53,
+      "no_change": 1.59,
+      "ridge": 1.5890271663665771,
+      "tensorflow": 1.4263323211669923
+    },
+    {
+      "quarter": "2021Q4",
+      "observed_pct": 1.57,
+      "no_change": 1.53,
+      "ridge": 1.5108580589294434,
+      "tensorflow": 1.4101785409450531
+    },
+    {
+      "quarter": "2022Q1",
+      "observed_pct": 1.69,
+      "no_change": 1.57,
+      "ridge": 1.6038877964019775,
+      "tensorflow": 1.5444559526443482
+    },
+    {
+      "quarter": "2022Q2",
+      "observed_pct": 1.83,
+      "no_change": 1.69,
+      "ridge": 1.7811825275421143,
+      "tensorflow": 1.7079524719715118
+    },
+    {
+      "quarter": "2022Q3",
+      "observed_pct": 2.05,
+      "no_change": 1.83,
+      "ridge": 1.947879672050476,
+      "tensorflow": 1.874907182455063
+    },
+    {
+      "quarter": "2022Q4",
+      "observed_pct": 2.26,
+      "no_change": 2.05,
+      "ridge": 2.185563802719116,
+      "tensorflow": 2.123419481515884
+    },
+    {
+      "quarter": "2023Q1",
+      "observed_pct": 2.47,
+      "no_change": 2.26,
+      "ridge": 2.4047341346740723,
+      "tensorflow": 2.361386934518814
+    },
+    {
+      "quarter": "2023Q2",
+      "observed_pct": 2.75,
+      "no_change": 2.47,
+      "ridge": 2.6142077445983887,
+      "tensorflow": 2.5763784658908846
+    },
+    {
+      "quarter": "2023Q3",
+      "observed_pct": 2.94,
+      "no_change": 2.75,
+      "ridge": 2.892425537109375,
+      "tensorflow": 2.889147460460663
+    },
+    {
+      "quarter": "2023Q4",
+      "observed_pct": 3.1,
+      "no_change": 2.94,
+      "ridge": 3.0754497051239014,
+      "tensorflow": 3.089206072092056
+    },
+    {
+      "quarter": "2024Q1",
+      "observed_pct": 3.17,
+      "no_change": 3.1,
+      "ridge": 3.214357614517212,
+      "tensorflow": 3.2221033036708833
+    },
+    {
+      "quarter": "2024Q2",
+      "observed_pct": 3.23,
+      "no_change": 3.17,
+      "ridge": 3.2500462532043457,
+      "tensorflow": 3.263987077474594
+    },
+    {
+      "quarter": "2024Q3",
+      "observed_pct": 3.2,
+      "no_change": 3.23,
+      "ridge": 3.2835140228271484,
+      "tensorflow": 3.295680205821991
+    },
+    {
+      "quarter": "2024Q4",
+      "observed_pct": 3.08,
+      "no_change": 3.2,
+      "ridge": 3.2274250984191895,
+      "tensorflow": 3.2372407138347628
+    },
+    {
+      "quarter": "2025Q1",
+      "observed_pct": 3.05,
+      "no_change": 3.08,
+      "ridge": 3.078340768814087,
+      "tensorflow": 3.059350417852402
+    },
+    {
+      "quarter": "2025Q2",
+      "observed_pct": 3.04,
+      "no_change": 3.05,
+      "ridge": 3.0333471298217773,
+      "tensorflow": 3.0247247397899626
+    },
+    {
+      "quarter": "2025Q3",
+      "observed_pct": 2.98,
+      "no_change": 3.04,
+      "ridge": 3.034308433532715,
+      "tensorflow": 3.0492782974243164
+    },
+    {
+      "quarter": "2025Q4",
+      "observed_pct": 2.94,
+      "no_change": 2.98,
+      "ridge": 2.9845094680786133,
+      "tensorflow": 2.9791551637649536
+    },
+    {
+      "quarter": "2026Q1",
+      "observed_pct": 2.91,
+      "no_change": 2.94,
+      "ridge": 2.9412951469421387,
+      "tensorflow": 2.927010359764099
+    },
+    {
+      "quarter": "2026Q2",
+      "observed_pct": 2.85,
+      "no_change": 2.91,
+      "ridge": 2.911940336227417,
+      "tensorflow": 2.905342254638672
+    },
+    {
+      "quarter": "2026Q3",
+      "observed_pct": 2.83,
+      "no_change": 2.85,
+      "ridge": 2.854339122772217,
+      "tensorflow": 2.8378647923469544
+    }
+  ]
+}
