@@ -1,6 +1,6 @@
 {
   "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCCLACBS",
-  "input_mode": "live",
+  "input_mode": "snapshot",
   "snapshot_sha256": "59567c9a84cfa170bd5c65f58a7cc288ffddfc6d66dfa99df43dcde1abc1d6a6",
   "tensorflow_version": "2.20.0",
   "quarters": 143,
@@ -34,7 +34,7 @@
     "ridge": 0.5507395267486572,
     "tensorflow": 0.6495787054300308
   },
-  "decision": "Retain the no-change benchmark as the reference forecast",
+  "decision": "TensorFlow did not meet the advancement rule; ridge autoregression has the lowest holdout MAE and is the candidate for further validation",
   "holdout_forecasts": [
     {
       "quarter": "2020Q4",

@@ -92,7 +92,12 @@ def main():
     mae = {name: float(np.abs(values - actual).mean()) for name, values in forecasts.items()}
     difference = np.abs(forecasts["tensorflow"] - actual) - np.abs(forecasts["no_change"] - actual)
     ci = paired_interval(difference)
-    decision = "Advance TensorFlow for further validation" if ci[1] < 0 and mae["tensorflow"] < mae["ridge"] else "Retain the no-change benchmark as the reference forecast"
+    if ci[1] < 0 and mae["tensorflow"] < mae["ridge"]:
+        decision = "Advance TensorFlow for further validation"
+    elif mae["ridge"] < mae["no_change"]:
+        decision = "TensorFlow did not meet the advancement rule; ridge autoregression has the lowest holdout MAE and is the candidate for further validation"
+    else:
+        decision = "Retain the no-change benchmark as the reference forecast"
     refit = fit_models(x, y)
     latest = rates[-LAGS:][::-1].copy()
     stressed = latest.copy()
